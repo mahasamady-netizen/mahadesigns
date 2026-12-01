@@ -3,7 +3,9 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mahasamady-netizen.github.io/mahadesigns/</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-01</lastmod>
+    <image:image><image:loc>https://mir-s3-cdn-cf.behance.net/projects/max_808/afa81e259284119.Y3JvcCwyODAwLDIxOTAsMCww.png</image:loc></image:image>
+    <image:image><image:loc>https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/33ea91259284119.6b0e666a2d598.png</image:loc></image:image>
     <image:image><image:loc>https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/d2c384257740243.6ae230ae2008a.png</image:loc></image:image>
     <image:image><image:loc>https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/3c4d7e253107193.6a606e0d4957b.png</image:loc></image:image>
     <image:image><image:loc>https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/de3bd5254267627.6a7eaf437c8c1.png</image:loc></image:image>
